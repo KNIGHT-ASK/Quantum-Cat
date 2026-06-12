@@ -1,0 +1,6 @@
+# Sitemaps and Crawling Rules for Quantum-Cat Toolkits
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://ais-dev-brsjoccp22o37przfupwam-457946743046.asia-southeast1.run.app/sitemap.xml
